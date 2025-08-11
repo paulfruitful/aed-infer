@@ -1,0 +1,14 @@
+version: "1.0"
+python:
+  install:
+    - librosa
+    - numpy
+    - panns_inference
+  command: "python3 predict.py"
+  entrypoint: "predict"
+  input:
+    audio_file:
+      type: file
+      description: "Audio WAV file"
+  output:
+    type: json
